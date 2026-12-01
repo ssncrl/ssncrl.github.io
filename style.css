@@ -327,6 +327,11 @@ p {
   color: var(--muted);
 }
 
+.more-updates summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
 /* Contact and footer */
 .contact-links {
   display: flex;
