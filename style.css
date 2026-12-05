@@ -510,7 +510,11 @@ a:hover {
 /* Research interests as readable paragraphs */
 .interest-list {
   max-width: 800px;
-  margin-block: 24px;
+  margin: 0 0 24px;
+}
+
+#interests h2 {
+  margin-bottom: 8px;
 }
 
 .interest-list p {
