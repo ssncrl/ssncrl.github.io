@@ -327,6 +327,25 @@ p {
   color: var(--muted);
 }
 
+.research-feature {
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+  align-items: start;
+}
+
+.research-feature-image {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.research-feature-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
 .more-updates summary {
   cursor: pointer;
   font-weight: 600;
@@ -403,6 +422,15 @@ p {
   .entry {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+
+  .research-feature {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .research-feature-image {
+    max-width: 480px;
   }
 
   .footer-inner {
