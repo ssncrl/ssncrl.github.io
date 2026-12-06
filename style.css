@@ -535,23 +535,8 @@ a:hover {
   transform: none;
 }
 
-/* Research interests as readable paragraphs */
-.interest-list {
-  max-width: 800px;
-  margin: 0 0 24px;
-}
-
 #interests h2 {
   margin-bottom: 8px;
-}
-
-.interest-list p {
-  margin-bottom: 20px;
-  color: #171717;
-}
-
-.interest-list strong {
-  font-weight: 700;
 }
 
 /* News entries */
