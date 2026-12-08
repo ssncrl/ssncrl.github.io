@@ -86,32 +86,18 @@
 
               <h4>Abstract</h4>
               <p>
-                As the U.S. elderly population expands, the need for technology
-                that preserves personal independence during high-mobility tasks
-                like bathing has exposed critical failures in current systems,
-                specifically regarding sensor occlusion, capacitive noise, privacy,
-                and prohibitive computational overhead. In this paper, we develop
-                and validate a waterproof smart assistive device that uses the
-                Learning by Demonstration (LbD) Kinesthetic Teaching approach to
-                autonomously perform scrubbing tasks without exerting unsafe
-                shear forces. This research presents four primary objectives: (1)
-                the design and fabrication of a soft silicon end-effector using
-                EcoFlex material with an embedded strain-gauge-based sensor; (2)
-                the development of a calibration system utilizing a signal
-                amplifier and Arduino Nano to accurately decouple sensor data
-                from the non-linear mechanical interference of the silicon
-                housing; (3) the implementation of Kinesthetic Teaching via a ROS
-                (Robot Operating System) interface on a Universal Robot (UR3),
-                used to record and smooth natural washing trajectories on a
-                human dummy; and (4) the use of admittance and impedance control
-                architecture to dynamically adjust the end effector's force to
-                maintain a contact force of 2.0N and not exceed the applied
-                biomechanical safety threshold of 5.0N. This project is expected
-                to result in consistent functionality across test cycles,
-                providing a feasible solution for mobility-limited adults while
-                also generating technical knowledge regarding soft-robot contact
-                mechanics, Arduino-based sensor calibration, ROS-integrated
-                control, and embedded soft silicon end-effectors.
+                Although over 8.2 million Americans struggle with daily self-care activities, specialized assistive tools
+                designed to help mobility-limited adults bathe independently remain severely underexplored. To address
+                this critical gap, this paper presents the design, fabrication, and experimental validation of a modular,
+                layered hybrid with mechanical anchoring end-effector for automated bathing . The assembly combines a
+                flexible Ecoflex outer layer with a semi-rigid TPU core in which a custom-calibrated strain-gauge load cell is
+                embedded to measure contact forces accurately during deployment. Built on ROS 2 Jazzy, the control
+                architecture pairs an admittance controller with a 5.0 N emergency safety watchdog. This supervisory layer
+                continuously monitors Learning from Demonstration (LfD) trajectories executed by a UR3 robotic arm.
+                Experimental testing demonstrated that this integrated architecture reliably detected safety threshold
+                breaches, triggered automated console warnings in approximately 1.24 ms and subsequently logged a
+                peak stress response of 6.867 N. Ultimately, this framework provides a scalable baseline for safe physical
+                human-robot interaction (pHRI) during automated bathing routines.
               </p>
 
               <p>
