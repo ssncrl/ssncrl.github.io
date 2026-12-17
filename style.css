@@ -126,7 +126,7 @@ main {
 }
 
 .section {
-  padding-block: 48px;
+  padding-block: 40px;
   border-bottom: 1px solid var(--border);
   scroll-margin-top: 78px;
 }
@@ -176,14 +176,14 @@ p {
 }
 
 .intro {
-  padding-block: 54px 48px;
+  padding-block: 42px 38px;
 }
 
 .intro-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 250px;
+  grid-template-columns: minmax(0, 1fr) 220px;
   align-items: start;
-  gap: 48px;
+  gap: 36px;
 }
 
 .intro-copy {
@@ -247,12 +247,12 @@ p {
 .question-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
+  gap: 24px;
 }
 
 .question {
   min-height: 100%;
-  padding: 20px;
+  padding: 18px;
   background: var(--soft);
   border: 1px solid var(--border);
   border-radius: 6px;
@@ -271,10 +271,10 @@ p {
 
 .research-entry {
   display: grid;
-  grid-template-columns: minmax(220px, 0.78fr) minmax(0, 1.4fr);
+  grid-template-columns: minmax(0, 225px) minmax(0, 1fr);
   align-items: start;
-  gap: 28px;
-  padding-block: 28px;
+  gap: 24px;
+  padding-block: 22px;
   border-top: 1px solid var(--border);
   scroll-margin-top: 88px;
 }
@@ -285,7 +285,7 @@ p {
 
 .entry-image img {
   width: 100%;
-  max-height: 330px;
+  max-height: 170px;
   aspect-ratio: 4 / 3;
   border: 1px solid var(--border);
   object-fit: cover;
@@ -403,13 +403,13 @@ p {
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+  gap: 18px;
   margin-top: 20px;
 }
 
 .project-card {
   min-width: 0;
-  padding: 20px;
+  padding: 18px;
   background: var(--soft);
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -425,18 +425,18 @@ p {
 }
 
 .project-image {
-  margin: -20px -20px 16px;
+  margin: -18px -18px 14px;
 }
 
 .project-image img {
-  max-height: 260px;
+  max-height: 220px;
   aspect-ratio: 16 / 9;
   border: 0;
   border-radius: 7px 7px 0 0;
 }
 
 .project-image figcaption {
-  padding-inline: 16px;
+  padding-inline: 14px;
 }
 
 .timeline {
@@ -608,7 +608,7 @@ p {
 }
 
 .research-feature {
-  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
 }
 
 .research-feature-image {
@@ -617,6 +617,7 @@ p {
 
 .research-feature-image img {
   width: 100%;
+  max-height: 215px;
   aspect-ratio: 4 / 3;
   border: 1px solid var(--border);
   object-fit: cover;
@@ -703,12 +704,12 @@ p {
   }
 
   .intro-layout {
-    grid-template-columns: minmax(0, 1fr) 210px;
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr) 190px;
+    gap: 24px;
   }
 
   .research-feature {
-    grid-template-columns: minmax(190px, 0.8fr) minmax(0, 1.2fr);
+    grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
   }
 }
 
@@ -718,17 +719,17 @@ p {
   }
 
   .section {
-    padding-block: 36px;
+    padding-block: 30px;
     scroll-margin-top: 120px;
   }
 
   .intro {
-    padding-block: 36px;
+    padding-block: 30px;
   }
 
   .intro-layout {
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 18px;
   }
 
   .portrait {
@@ -748,15 +749,15 @@ p {
   }
 
   .research-entry {
-    gap: 17px;
+    gap: 12px;
   }
 
   .entry-image {
-    max-width: 480px;
+    max-width: 260px;
   }
 
   .research-feature {
-    gap: 14px;
+    gap: 12px;
   }
 
   .news-list > li,
