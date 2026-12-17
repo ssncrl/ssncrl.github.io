@@ -271,7 +271,7 @@ p {
 
 .research-entry {
   display: grid;
-  grid-template-columns: minmax(0, 225px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 205px) minmax(0, 1fr);
   align-items: start;
   gap: 24px;
   padding-block: 22px;
@@ -285,7 +285,7 @@ p {
 
 .entry-image img {
   width: 100%;
-  max-height: 170px;
+  max-height: 155px;
   aspect-ratio: 4 / 3;
   border: 1px solid var(--border);
   object-fit: cover;
@@ -753,7 +753,7 @@ p {
   }
 
   .entry-image {
-    max-width: 260px;
+    max-width: 220px;
   }
 
   .research-feature {
