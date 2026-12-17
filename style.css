@@ -18,6 +18,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 6rem;
+  zoom: 0.84;
 }
 
 body {
@@ -507,6 +508,11 @@ p {
   object-fit: cover;
 }
 
+.project-image-landscape img {
+  max-height: none;
+  aspect-ratio: 16 / 9;
+}
+
 .project-image-link {
   display: block;
 }
@@ -883,6 +889,10 @@ p {
 }
 
 @media (max-width: 640px) {
+  html {
+    zoom: 1;
+  }
+
   .container {
     width: calc(100% - 36px);
   }
