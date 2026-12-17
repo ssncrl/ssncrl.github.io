@@ -130,15 +130,26 @@
             </div>
           </article>
 
-          <article class="entry">
+          <article class="entry" id="semantic-xr">
             <div class="entry-date">Assistive Mixed Reality</div>
             <div>
               <h3>Semantic Intent Recognition for Assistive XR: Reducing Auditory Clutter via BGE-Driven Querying on HoloLens 2 </h3>
               <p>
-                Built a HoloLens 2 assistive XR prototype to help blind and low-vision users find objects hands-free. I designed a local Python FastAPI relay that takes on-demand camera captures and transcribed voice requests over Wi-Fi, pairing Windows speech recognition with keyword intent rules, BGE semantic matching against a curated classroom phrase set, and YOLOv10n object detection. On the headset side, I built a Unity C# client that turns the returned image coordinates into steady, directional audio cues.
+                <strong>Technical contributions:</strong> Designed a HoloLens
+                2-to-FastAPI workflow integrating Windows speech recognition,
+                keyword intent rules, BGE-Large semantic embeddings against a
+                curated classroom phrase set, YOLOv10n object detection, and
+                Unity-based directional audio feedback.
               </p>
               <p>
-                Through this project, we are exploring whether filtering a scene down to only what a user asks for can meaningfully reduce auditory clutter and cognitive load without sacrificing responsiveness. Our evaluation focuses on measuring end-to-end system latency, task time-to-find, and perceived user workload (NASA-TLX) in real-world indoor spaces.
+                <strong>Current status:</strong> Prototype architecture and
+                implementation work are underway; manuscript preparation is in
+                progress. A user study is planned to measure time-to-find and
+                perceived workload (NASA-TLX), alongside end-to-end system
+                latency, and to examine whether query-focused filtering
+                reduces auditory clutter and cognitive load while preserving
+                responsiveness in real-world indoor spaces. These evaluation
+                outcomes have not yet been collected.
               </p>
             <!--
             <p>

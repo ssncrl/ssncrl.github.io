@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,382 +5,588 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta
     name="description"
-    content="Susan-Carol Besong's portfolio of robotics projects, assistive technology research, and software engineering."
+    content="Susan-Carol Besong is a Software Engineering undergraduate and McNair Scholar at the University of Central Missouri researching intelligent assistive robotics, physical human-robot interaction, and adaptive manipulation."
   >
-  <title>About | Susan-Carol Besong</title>
+  <meta name="theme-color" content="#ffffff">
+  <title>Susan-Carol Besong</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
   <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
-      <a class="brand" href="index.html">Susan-Carol Besong</a>
-
+      <a class="brand" href="#about">Susan-Carol Besong</a>
       <ul class="nav-links">
-        <li><a href="index.html" aria-current="page">About</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="assets/documents/SusanCarolBesong_Academic_CV_W.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#honors">Honors</a></li>
+        <li><a href="#cv">CV</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <!-- About -->
-    <section class="hero container" id="about">
-      <div class="hero-copy">
-        <p class="section-label">
-          Software Engineering · Robotics &amp; Automation · Research
-        </p>
+  <main id="main-content">
+    <section class="intro section" id="about" aria-labelledby="about-title">
+      <div class="container intro-layout">
+        <div class="intro-copy">
+          <h1 id="about-title">Susan-Carol Besong</h1>
+          <p class="affiliation">
+          </p>
+          <p>
+            I am pursuing a B.S. in Software Engineering, a certificate in
+            Robotics and Automation, and a minor in Cybersecurity at the
+            University of Central Missouri. I am a McNair Scholar and a member
+            of the Honors College.
+          </p>
+          <p>
+            My research focuses on intelligent assistive robotics, physical 
+            human-robot interaction, and adaptive manipulation. I am interested 
+            in the co-design of robotic mechanisms, compliant materials, embedded 
+            sensing, and adaptive control, as well as integrating robot learning and
+            semantic reasoning to develop robotic systems that understand human intent 
+            and safely adapt to individual needs.
 
-        <h1>Hi, I'm Susan-Carol.</h1>
-
-        <img
-          class="about-photo"
-          src="assets/IMG_1666_Website.JPG"
-          alt="Portrait of Susan-Carol Besong"
-          width="300"
-          height="375"
-        >
-
-        <p class="lead">
-          I am a Software Engineering student at the University of 
-          Central Missouri, specializing in robotics and automation.
-          I enjoy working where software meets hardware, from embedded 
-          systems and mechanical design to user interfaces, and I'm 
-          especially interested in how these areas come together to build 
-          intelligent systems. Much of my current work explores how robots 
-          can understand human needs and provide safe, useful assistance, 
-          with the goal of developing adaptive robotic systems that improve 
-          accessibility, independence, and everyday life.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button" href="projects.html">My projects</a>
-          <a class="button button-secondary" href="research.html">
-            My research
-          </a>
-          <a
-            class="button button-secondary"
-            href="assets/documents/SusanCarolBesong_Academic_CV_W.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
+            My current work includes the mechanical design, fabrication, and experimental 
+            evaluation of a compliant robotic bathing end-effector, semantic intent recognition
+            for assistive extended reality, and investigating the accessibility and commercial feasibility of assistive robotic systems.
+          </p>
+          <p class="research-keywords">
+            Intelligent assistive robotics · Physical human-robot interaction ·
+            Adaptive manipulation · Embedded sensing · Semantic intent
+            recognition · Soft and compliant mechanisms
+          </p>
+          <ul class="contact-links" aria-label="Professional links">
+            <li><a href="#cv">Curriculum vitae</a></li>
+            <li><a href="https://github.com/ssncrl" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/susan-carol-besong-77b424241" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:susancarol.besong.tt@gmail.com">Email</a></li>
+          </ul>
+        </div>
+        <figure class="portrait">
+          <img
+            src="assets/IMG_1666_Website.JPG"
+            alt="Susan-Carol Besong pictured with colleagues"
+            width="300"
+            height="375"
+            fetchpriority="high"
           >
-            CV ↗
-          </a>
-          <a
-            class="button button-secondary"
-            href="https://www.linkedin.com/in/susan-carol-besong-77b424241"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-        </div>
+        </figure>
       </div>
     </section>
 
-    <!-- Research interests -->
-    <section class="page-section" id="interests">
+    <section class="section" id="research" aria-labelledby="research-title">
       <div class="container">
-        <p class="section-label">What I'm curious about</p>
-        <h2>Research Interests</h2>
-
-        <div class="card-grid">
-          <article class="card">
-            <p class="card-meta">01 / Physical assistive systems</p>
-            <h3>Assistive Robotics &amp; Mechatronic Design</h3>
+        <p class="eyebrow">Research interests</p>
+        <h2 id="research-title">Questions that guide my work</h2>
+        <div class="question-list">
+          <article class="question">
+            <h3>How can we co-design robotic mechanisms and control systems to enable safe, adaptive physical assistance?</h3>
             <p>
-              How can we design and develop robotic systems that enable safe,
-              compliant, and adaptive physical interaction with humans?
+              I am interested in developing compliant robotic mechanisms and
+              integrating distributed sensing and adaptive control to enable
+              robots to respond safely to changing contact conditions and
+              individual physical needs.
             </p>
           </article>
-
-          <article class="card">
-            <p class="card-meta">02 / Intelligent assistive systems</p>
-            <h3>Intelligent Perception &amp; Human-System Interaction</h3>
+          <article class="question">
+            <h3>How can robots understand human intent and translate it into adaptive physical assistance?</h3>
             <p>
-              How can we integrate human intent, sensory information, and
-              environmental context into intelligent systems that adapt to
-              individual needs and make the physical world more accessible?
+              I want to explore how learning from demonstration,
+              reinforcement learning, semantic reasoning, and multimodal
+              perception can inform task and motion planning, enabling robots
+              to adapt learned skills to individual preferences and changing
+              environments while preserving privacy and autonomy.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Selected research -->
-    <section class="page-section" id="selected-research">
+    <section class="section" id="selected-research" aria-labelledby="selected-research-title">
       <div class="container">
-        <p class="section-label">Research experience</p>
-        <h2>Selected Research</h2>
+        <p class="eyebrow">Selected research</p>
+        <h2 id="selected-research-title">Research projects</h2>
 
-        <div class="entry-list">
-          <article class="entry research-feature">
-            <figure class="research-feature-image">
-              <img
-                src="assets/Presentation%20Mokanne/Screenshot%202026-10-17%20161108.png"
-                alt="Assistive robotic bathing end-effector mounted on a UR3 robot"
-                loading="lazy"
-              >
-            </figure>
-            <div>
-              <p class="card-meta">ATMAE 2026 · Conference publication</p>
-              <h3>Assistive Robotic Bathing Tool</h3>
-              <p>
-                Designed a compliant, force-aware robotic end-effector to
-                support bathing assistance for mobility-limited adults.
-              </p>
-
-              <ul class="tag-list" aria-label="Project and publication types">
-                <li>Project</li>
-                <li>Paper / Poster</li>
-              </ul>
-
-              <div class="publication-actions">
-                <a class="button button-secondary"
-                   href="assets/documents/Besong_Long_ATMAE_2026.pdf"
-                   target="_blank"
-                   rel="noopener noreferrer">Paper PDF ↗</a>
-                <a class="button button-secondary"
-                   href="publications.html#conference-publications">Conference Proceedings</a>
-                <a class="button button-secondary"
-                   href="assets/documents/besong2026missing.bib"
-                   download>BibTeX ↓</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Current work -->
-    <section class="page-section" id="work">
-      <div class="container">
-        <p class="section-label">On my workbench</p>
-
-        <div class="section-title-row">
-          <h2>What I'm working on</h2>
-          <a href="projects.html">All projects →</a>
-        </div>
-
-        <div class="card-grid">
-          <article class="card">
-            <p class="card-meta">Robotics · Team leadership · Projects</p>
-            <h3>NASA Human Exploration Rover Challenge</h3>
+        <article class="research-entry" id="bathing-research">
+          <figure class="entry-image">
+            <img
+              src="assets/Presentation%20Mokanne/Screenshot%202026-10-17%20161108.png"
+              alt="Compliant robotic bathing end-effector mounted on a UR3 research robot"
+              loading="lazy"
+            >
+            <figcaption>Assistive bathing end-effector and UR3 research setup.</figcaption>
+          </figure>
+          <div class="entry-content">
+            <p class="entry-meta">McNair Undergraduate Researcher · University of Central Missouri · November 2025 – July 2026</p>
+            <h3>The Missing Middle: Assistive Robotic Bathing for Mobility-Limited Adults</h3>
+            <p><strong>Research advisor:</strong> Dr. Joseph Daniel Long</p>
             <p>
-              Coordinating a multidisciplinary team as we develop
-              our rover concept, work through design decisions, and
-              prepare to integrate its systems.
+              Designed and evaluated a compliant UR3 end-effector for bathing
+              assistance, combining a rigid PLA chassis, TPU mechanical
+              interlocks, and an Ecoflex silicone contact surface.
             </p>
-            <ul class="tag-list">
-              <li>System integration</li>
-              <li>Engineering coordination</li>
-              <li>Rover development</li>
+            <ul class="resource-links">
+              <li><a href="publications.html">Publications</a></li>
+              <li><a href="research.html#missing-middle">Research Details</a></li>
             </ul>
-            <a href="projects.html">Project details →</a>
-          </article>
-
-          <article class="card">
-            <p class="card-meta">Mixed reality · Ongoing research</p>
-            <h3>Semantic Querying In Mixed Reality</h3>
-            <p>
-              Exploring intent-filtered spatial guidance in HoloLens 2 and comparing it against unguided or full-scene narration to see how natural-language querying reduces auditory clutter and cognitive load in mixed reality.
-            </p>
-            <ul class="tag-list">
-              <li>HoloLens 2</li>
-              <li>Natural language</li>
-              <li>Experiment design</li>
-            </ul>
-            <a href="research.html">Research details →</a>
-          </article>
-
-          <article class="card">
-            <p class="card-meta">NASA SUITS · AI/ML Team Member · Projects</p>
-            <h3>NASA Spacesuit User Interface Technologies</h3>
-            <p>
-              Contributing to an advisory edge-computing subsystem that
-              combines natural-language intent recognition, computer vision,
-              predictive machine learning, and context-aware assistance to
-              reduce astronaut cognitive load during spacewalks.
-            </p>
-            <ul class="tag-list">
-              <li>Edge computing</li>
-              <li>AI/ML</li>
-              <li>Human-system interaction</li>
-            </ul>
-            <a href="projects.html">Project details →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- News and updates -->
-    <section class="page-section" id="updates">
-      <div class="container">
-        <h2>News &amp; updates</h2>
-
-        <div class="entry-list">
-          <article class="entry">
-            <div class="entry-date">December 2026</div>
-            <div>
-              <h3>Selected for the 2026–27 NASA SUITS competition</h3>
-              <p>
-                Our UCM team was selected as one of 10 university
-                teams nationwide for the NASA Spacesuit User Interface Technologies
-                competition.
-             </p>
-              <a href="projects.html">About my NASA SUITS work →</a>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-date">November 30, 2026</div>
-            <div>
-              <h3>NASA Space Apps Challenge Global Nominee</h3>
-              <p>
-                Selected as a Global Nominee for the 2026 NASA International
-                Space Apps Challenge for our immersive Mars exploration VR
-                experience, <em>Still Here: Stories of the Machines NASA Left on Mars</em>.
-              </p>
-              <a href="https://github.com/gnichol479/NASA-Hackathon-2026"
-                 target="_blank"
-                 rel="noopener noreferrer">Explore the project on GitHub ↗</a>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-date">November 2026</div>
-            <div>
-              <h3>ATMAE Conference Publication</h3>
-              <p>
-                Published <em>The Missing Middle: An Assistive Robotic Bathing
-                Tool for Mobility-Limited Adults</em> in the 2026 ATMAE Annual
-                Conference Proceedings.
-              </p>
-              <a href="publications.html">Read about the paper →</a>
-            </div>
-          </article>
-
-        </div>
-
-        <details class="more-updates">
-          <summary>See more updates</summary>
-          <div class="entry-list">
-            <article class="entry">
-              <div class="entry-date">November 18–20, 2026</div>
-              <div>
-                <h3>Presented research at the ATMAE Annual Conference</h3>
-                <p>
-                  Orally presented my assistive robotics research and poster
-                  presented the XR Student Organization research on semantic
-                  intent recognition for assistive XR at the ATMAE Annual
-                  Conference in New Orleans.
-                </p>
-              </div>
-            </article>
-
-            <article class="entry">
-              <div class="entry-date">October 8, 2026</div>
-              <div>
-                <h3>Selected for NASA HERC 2027</h3>
-                <p>
-                  UCM's Remote-Controlled Division team was selected as one
-                  of 21 university teams from eight countries to participate
-                  in the 2027 competition.
-                </p>
-                <ul class="tag-list">
-                  <li>Robotics</li>
-                  <li>Competition</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="entry">
-              <div class="entry-date">October 2026</div>
-              <div>
-                <h3>Helped organize MuleHacks</h3>
-                <p>
-                  Helped organize UCM's first 24-hour student hackathon,
-                  MuleHacks.
-                </p>
-              </div>
-            </article>
-
-            <article class="entry">
-              <div class="entry-date">September 2026</div>
-              <div>
-                <h3>MOKANNE Heartland McNair Research Conference</h3>
-                <p>
-                  Presented preliminary assistive robotics research and
-                  served as a student research session moderator.
-                </p>
-                <ul class="tag-list">
-                  <li>Research</li>
-                  <li>Academic Service</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="entry">
-              <div class="entry-date">September 2026</div>
-              <div>
-                <h3>Third place in the McNair Research Journal Competition</h3>
-                <p>
-                  Received third place in the McNair Research Journal
-                  Competition, with my full research paper selected for
-                  inclusion in the program's research journal.
-                </p>
-              </div>
-            </article>
-
-            <article class="entry">
-              <div class="entry-date">August 2026</div>
-              <div>
-                <h3>NASA HERC Remote-Controlled Division Team Lead</h3>
-                <p>
-                  Assumed responsibility for coordinating multidisciplinary
-                  rover development for the 2026–2027 competition cycle.
-                </p>
-                <ul class="tag-list">
-                  <li>Engineering</li>
-                  <li>Leadership</li>
-                </ul>
-              </div>
-            </article>
           </div>
+        </article>
+
+        <article class="research-entry" id="assistive-xr">
+          <figure class="entry-image">
+            <img
+              src="assets/projects/Assistive-XR-ATMAE-Poster.JPEG"
+              alt="Susan-Carol Besong and colleagues discussing the semantic intent recognition for assistive XR poster at ATMAE"
+              loading="lazy"
+            >
+            <figcaption>Discussing the assistive XR poster at ATMAE.</figcaption>
+          </figure>
+          <div class="entry-content">
+            <p class="entry-meta">Lead Undergraduate Researcher · May 2026–Present</p>
+            <h3>Semantic Intent Recognition for Assistive XR: Reducing Auditory Clutter via BGE-Driven Querying on HoloLens 2</h3>
+            <p>
+              Developing an assistive XR prototype that helps blind and
+              low-vision users locate objects through semantic voice queries
+              and directional audio feedback.
+            </p>
+            <ul class="resource-links">
+              <li><a href="#assistive-xr-poster">ATMAE poster citation</a></li>
+              <li><a href="research.html#semantic-xr">Research Details</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="research-entry" id="honors-research">
+          <figure class="entry-image">
+            <img
+              src="assets/projects/IMG_4556.jpg"
+              alt="Assistive bathing end-effector prototype with its compliant contact surface"
+              loading="lazy"
+            >
+            <figcaption>Assistive bathing prototype under study.</figcaption>
+          </figure>
+          <div class="entry-content">
+            <p class="entry-meta">Honors College Undergraduate Researcher · Dec 2026–Present</p>
+            <h3>User-Centered Evaluation and Commercial Feasibility of Assistive Robotic Bathing System</h3>
+            <p>
+              Investigating user needs, accessibility requirements, and
+              adoption barriers for robotic bathing assistance.
+            </p>
+            <p>
+              <strong>Current work:</strong> Designing a human-subject study
+              about perceptions of independence, privacy, safety,
+              affordability, and willingness to adopt assistive robotic
+              technologies; developing a market-feasibility and
+              commercialization framework informed by customer discovery and
+              value-proposition analysis.
+            </p>
+            <p>
+              The study and feasibility analysis are in progress. No
+              participant findings or commercial outcomes are reported yet.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <p class="eyebrow">Publications and presentations</p>
+        <h2 id="publications-title">Scholarly work</h2>
+
+        <h3 class="subsection-title">Publications</h3>
+        <ol class="citation-list">
+          <li>
+            <p class="publication-type">Double-blind peer-reviewed conference publication</p>
+            <p>
+              <strong>Besong, S.-C. E.</strong>, &amp; Long, J. D. (2026).
+              The Missing Middle: An Assistive Robotic Bathing Tool for
+              Mobility-Limited Adults. <em>Proceedings of the 2026 ATMAE
+              Annual Conference</em>, pp. 147–164.
+            </p>
+            <ul class="resource-links">
+              <li><a href="assets/documents/Besong_Long_ATMAE_2026.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a></li>
+              <li><a href="publications.html#conference-publications">Proceedings Details</a></li>
+              <li><a href="assets/documents/besong2026missing.bib" download>BibTeX</a></li>
+            </ul>
+          </li>
+          <li>
+            <p class="publication-type">McNair Research Journal version</p>
+            <p>
+              <strong>Besong, S.-C. E.</strong>, &amp; Long, J. D. (2026).
+              The Missing Middle: An Assistive Robotic Bathing Device for
+              Mobility-Limited Adults. <em>University of Central Missouri
+              McNair Research Journal</em>, Vol. 35, pp. 22–29.
+            </p>
+            <ul class="resource-links">
+              <li><a href="assets/documents/Besong_Long_McNair_Research_Journal_2026.pdf" target="_blank" rel="noopener noreferrer">McNair Research Journal PDF</a></li>
+              <li><a href="assets/documents/besong2026mcnair.bib" download>BibTeX</a></li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 class="subsection-title">Conference presentations</h3>
+        <ol class="citation-list presentation-list">
+          <li>
+            <p>
+              <strong>Besong, S.-C. E.</strong>, &amp; Long, J. D. (2026,
+              November). “The Missing Middle: An Assistive Robotic Bathing
+              Tool for Mobility-Limited Adults.” Oral presentation, ATMAE
+              Annual Conference, New Orleans, Louisiana.
+            </p>
+            <a href="assets/documents/Besong_Long_ATMAE_2026.pdf" target="_blank" rel="noopener noreferrer">Related paper PDF</a>
+          </li>
+          <li id="assistive-xr-poster">
+            <p>
+              <strong>Besong, S.-C. E.</strong>, Atherton, A., Avadootha, N.,
+              Hustead, B., &amp; Rogers, N. (2026, November). “Semantic Intent
+              Recognition for Assistive XR: Reducing Auditory Clutter via
+              LLM-Driven Querying on HoloLens 2.” Poster presentation, ATMAE
+              Annual Conference, New Orleans, Louisiana.
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Besong, S.-C. E.</strong>, &amp; Long, J. D. (2026,
+              November). “The Missing Middle: An Assistive Robotic Bathing
+              Tool for Mobility-Limited Adults.” Poster presentation, UCM
+              McNair Research Poster Showcase.
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Besong, S.-C. E.</strong>, &amp; Long, J. D. (2026,
+              September). “The Missing Middle: An Assistive Robotic Bathing
+              Tool for Mobility-Limited Adults.” Oral presentation, MOKANNE
+              Heartland McNair Research Conference.
+            </p>
+          </li>
+          <li>
+            <p>
+              <strong>Besong, S.-C. E.</strong>, &amp; Long, J. D. (2026,
+              September). “The Missing Middle: An Assistive Robotic Bathing
+              Tool for Mobility-Limited Adults.” Oral presentation, UCM
+              McNair Research Symposium.
+            </p>
+          </li>
+        </ol>
+        <p class="section-more">
+          <a href="publications.html">More Publication Details</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <p class="eyebrow">News &amp; updates</p>
+        <h2 id="news-title">Recent updates</h2>
+        <ol class="news-list">
+          <li>
+            <time datetime="2026-12">December 2026</time>
+            <p>UCM was selected as one of 10 university teams nationwide for the 2026–27 NASA SUITS competition.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-30">November 30, 2026</time>
+            <p>NASA Space Apps Challenge project <em>Abandoned but Not Forgotten</em> was named a Global Nominee.</p>
+          </li>
+          <li>
+            <time datetime="2026-11">November 2026</time>
+            <p>Presented assistive bathing research at ATMAE; the work appeared in the conference proceedings.</p>
+          </li>
+        </ol>
+        <details class="archive">
+          <summary>Earlier updates</summary>
+          <ol class="news-list archive-list">
+            <li>
+              <time datetime="2026-11">November 18–20, 2026</time>
+              <p>Presented assistive bathing research orally and presented the assistive XR research poster at the ATMAE Annual Conference in New Orleans.</p>
+            </li>
+            <li>
+              <time datetime="2026-10-08">October 8, 2026</time>
+              <p>UCM's NASA HERC Remote-Controlled Division team was selected as one of 21 university teams from eight countries for the 2027 competition.</p>
+            </li>
+            <li>
+              <time datetime="2026-10">October 2026</time>
+              <p>Co-organized MuleHacks, UCM's first 24-hour student hackathon.</p>
+            </li>
+            <li>
+              <time datetime="2026-09">September 2026</time>
+              <p>Presented preliminary assistive robotics research and moderated student research sessions at the MOKANNE Heartland McNair Research Conference.</p>
+            </li>
+            <li>
+              <time datetime="2026-09">September 2026</time>
+              <p>Earned third place in the McNair Research Paper Competition; the paper was selected for the program's research journal.</p>
+            </li>
+            <li>
+              <time datetime="2026-08">August 2026</time>
+              <p>Became team lead for UCM's NASA HERC Remote-Controlled Division team.</p>
+            </li>
+            <li>
+              <time datetime="2026-04">April 2026</time>
+              <p>Led electrical and programming work for UCM's first-place NASA HERC Human-Powered Division team.</p>
+            </li>
+          </ol>
         </details>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="page-section" id="contact">
-      <div class="container">      
-        <h2>Let's connect.</h2>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="eyebrow">Engineering projects</p>
+        <h2 id="projects-title">Selected engineering work</h2>
 
-        <p class="lead">
-          I'm always glad to connect with people working in robotics,
-          assistive technology, and related research.
-        </p>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="entry-meta">NASA HERC · Remote-Controlled Division · Aug 2026–Present</p>
+            <h3>NASA Human Exploration Rover Challenge</h3>
+            <p>
+              Lead a multidisciplinary team selected as one of 21 university
+              teams for the 2027 competition. Coordinate mechanical,
+              electrical, software, and safety workstreams for a remotely
+              operated rover with autonomous functionality.
+            </p>
+            <p>
+              Current system planning integrates a custom nylon chassis,
+              rear-wheel drive, front steering, Raspberry Pi Pico control,
+              NVIDIA Jetson Orin Nano processing, 360° LiDAR, and camera-based
+              sensing. Technical documentation, requirements analysis,
+              subsystem decisions, and milestone planning are part of my role.
+            </p>
+            <a href="projects.html#nasa-herc-remote">Project Details</a>
+          </article>
 
-        <div class="contact-links">
-          <a href="https://github.com/ssncrl"
-             target="_blank"
-             rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/susan-carol-besong-77b424241"
-             target="_blank"
-              rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="mailto:susancarol.besong.tt@gmail.com">Email ↗</a>
+          <article class="project-card">
+            <figure class="entry-image project-image">
+              <img
+                src="assets/HERC/IMG_3325.JPG"
+                alt="UCM NASA HERC Human-Powered Division team after its first-place finish"
+                loading="lazy"
+              >
+              <figcaption>UCM's 2026 Human-Powered Division Task-Tool team.</figcaption>
+            </figure>
+            <p class="entry-meta">NASA HERC · Human-Powered Division · Aug 2025–Apr 2026</p>
+            <h3>Rover instrumentation and telemetry</h3>
+            <p>
+              Led electrical and programming work for UCM's first-place
+              College/University Division team. Built Raspberry Pi Pico 2
+              W/MicroPython instrumentation for soil-moisture, pH, and CO₂
+              sensing, integrated BLE telemetry, and tested the system through
+              a four-day runtime test.
+            </p>
+            <ul class="resource-links">
+              <li><a href="https://github.com/ssncrl/NASA-HERC-26" target="_blank" rel="noopener noreferrer">Project code on GitHub</a></li>
+              <li><a href="projects.html#nasa-herc-human-powered">Project Details</a></li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <p class="entry-meta">NASA SUITS · AI/ML team member · Oct 2026–Present</p>
+            <h3>Spacesuit User Interface Technologies</h3>
+            <p>
+              Contribute to an advisory edge-computing subsystem that
+              integrates natural-language intent recognition, computer
+              vision, predictive machine learning, and context-aware
+              assistance to reduce astronaut cognitive load during
+              extravehicular activities. Reviewed technical, architecture,
+              safety, and research-compliance sections of the team's
+              successful 2026–27 proposal.
+            </p>
+            <ul class="resource-links">
+              <li><a href="assets/videos/NASA-Selection-Announcement.mov" target="_blank" rel="noopener noreferrer">NASA Selection Announcement</a></li>
+              <li><a href="projects.html#nasa-suits">Project Details</a></li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <p class="entry-meta">NASA International Space Apps Challenge · Nov 2026</p>
+            <h3><em>Abandoned but Not Forgotten</em></h3>
+            <p>
+              Collaborated on an educational Unity and C# virtual-reality
+              experience about the NASA missions Opportunity, InSight, and
+              Ingenuity, developing interactive mission environments, landing
+              sequences, and educational experiences. The project was named a
+              Global Nominee and advanced to global judging.
+            </p>
+            <ul class="resource-links">
+              <li><a href="https://github.com/gnichol479/NASA-Hackathon-2026" target="_blank" rel="noopener noreferrer">Project repository</a></li>
+              <li><a href="projects.html#nasa-space-apps">Project Details</a></li>
+            </ul>
+          </article>
         </div>
+
+        <p class="section-more">
+          <a href="projects.html">All project details, including earlier work such as Guardix</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <p class="eyebrow">Education and experience</p>
+        <h2 id="experience-title">Academic and professional timeline</h2>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12">Dec 2026–Present</time>
+            <div>
+              <h3>Honors College Undergraduate Researcher · UCM</h3>
+              <p>Studying user-centered evaluation and commercial feasibility of assistive robotic bathing; advisor: Dr. Dan Jensen.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-10">Oct 2026–Present</time>
+            <div>
+              <h3>AI/ML Team Member · NASA SUITS, UCM</h3>
+              <p>Contributing to an advisory edge-computing subsystem; reviewed the team's accepted competition proposal.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-08">Aug 2026–Present</time>
+            <div>
+              <h3>Remote-Controlled Division Team Lead · NASA HERC, UCM</h3>
+              <p>Coordinating team requirements, subsystem planning, and engineering deliverables.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-08">Aug 2026–Present</time>
+            <div>
+              <h3>Academic Tutor · Learning Commons, UCM</h3>
+              <p>Support undergraduate computer science students with programming, debugging, and computational problem-solving.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-05">May 2026–Present</time>
+            <div>
+              <h3>Lead Undergraduate Researcher · Digital Learning and Instructional Innovation, UCM</h3>
+              <p>Developing an assistive XR system for semantic object queries and directional spoken guidance; mentor: Bryan Tebbenkamp.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2025-11">Nov 2025–Jul 2026</time>
+            <div>
+              <h3>McNair Undergraduate Researcher · UCM Robotics and Automation Lab</h3>
+              <p>Designed and evaluated the assistive robotic bathing end-effector; advisor: Dr. Joseph Daniel Long.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2025-08">Aug 2025–Apr 2026</time>
+            <div>
+              <h3>Electrical and Programming Lead · NASA HERC, UCM</h3>
+              <p>Led embedded sensing and telemetry work for the first-place Human-Powered Division team.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2024-06">Jun 2024–May 2025</time>
+            <div>
+              <h3>Security Intern, Full-Stack Development · Tyler Technologies</h3>
+              <p>Built Django, MySQL, and REST API integrations for a production cybersecurity platform as part of a five-person Agile team.</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2023-07">Jul 2023–Sep 2026</time>
+            <div>
+              <h3>Youth Ambassador · The DeBruce Foundation</h3>
+              <p>Contributed to workforce-readiness initiatives through product feedback, tool testing, focus groups, and youth advisory discussions.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="service" aria-labelledby="service-title">
+      <div class="container">
+        <p class="eyebrow">Teaching, leadership and service</p>
+        <h2 id="service-title">Learning and community</h2>
+        <ul class="service-list">
+          <li>
+            <p class="entry-meta">Sep 2025–Present · Founder and President, XR Student Organization, UCM</p>
+            <p>
+              Founded the organization and lead workshops, research
+              activities, and student projects. Organized Unity, C#, and
+              3D-printing workshops and VR outreach for 50+ participants;
+              secured $2,660 in institutional funding.
+            </p>
+          </li>
+          <li>
+            <p class="entry-meta">Aug 2026–Present · Technical Workshop Facilitator, XR Student Organization</p>
+            <p>
+              Develop and lead introductory XR, Unity, and 3D-printing
+              learning activities for students across majors and experience
+              levels.
+            </p>
+          </li>
+          <li>
+            <p class="entry-meta">May–Sep 2026 · Founding Organizer, Finance and Operations, MuleHacks ACM</p>
+            <p>
+              Co-organized UCM's first 24-hour student hackathon, coordinating
+              purchasing, catering, funding, and event operations.
+            </p>
+          </li>
+          <li>
+            <p class="entry-meta">Jan 2026–Present · Treasurer, African Student Association, UCM</p>
+            <p>
+              Secured $1,390 in institutional funding for cultural programming
+              and student engagement; coordinate educational events and
+              logistics.
+            </p>
+          </li>
+          <li>
+            <p class="entry-meta">Sep 2026 · Student Research Presentation Moderator, MOKANNE Heartland McNair</p>
+            <p>Moderated undergraduate research sessions and supported presenters with session timing.</p>
+          </li>
+          <li>
+            <p class="entry-meta">Mar–Jul 2026 · Community Service Tutor, UCM Anchor Institution</p>
+            <p>Supported K–12 students in reading, mathematics, academic strategies, and goal setting.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="honors" aria-labelledby="honors-title">
+      <div class="container">
+        <p class="eyebrow">Honors and funding</p>
+        <h2 id="honors-title">Selected recognition</h2>
+        <ul class="honor-list">
+          <li><time datetime="2026-11">Nov 2026</time><span>NASA International Space Apps Challenge Global Nominee.</span></li>
+          <li><time datetime="2026-09">Sep 2026</time><span>Third place, UCM McNair Research Paper Competition; paper selected for the program's research journal.</span></li>
+          <li><time datetime="2026-04">Apr 2026</time><span>First place, NASA Human Exploration Rover Challenge Human-Powered College/University Division.</span></li>
+          <li><time datetime="2025-10">Oct 2025–Present</time><span>McNair Scholar, Ronald E. McNair Postbaccalaureate Achievement Program, UCM.</span></li>
+          <li><time datetime="2025">2025–2026</time><span>UCM President's Scholars Scholarship; Honors College; Mildred I. Harmon Scholarship; Dean's List (Fall 2025 and Fall 2026).</span></li>
+          <li><time datetime="2026">2026</time><span>Undergraduate Scholars Grant, UCM; Professional Development Grant, UCM Honors College; McNair research stipend and materials funding.</span></li>
+          <li><time datetime="2024-02">Feb–Apr 2024</time><span>DECA Independent Business Plan (Guardix): first place at district, third place at Missouri state, and International Career Development Conference qualifier.</span></li>
+          <li><time datetime="2024">2024</time><span>Black Achiever Scholarship; Kansas City Red Bridge Lions Scholarship; Angela Pearson Scholarship.</span></li>
+        </ul>
+        <p class="availability-note">Grant and stipend amounts are omitted.</p>
+      </div>
+    </section>
+
+    <section class="section cv-section" id="cv" aria-label="CV and contact links">
+      <div class="container">
+        <ul class="contact-links" aria-label="CV and contact links">
+          <li>
+            <a
+              href="assets/documents/SusanCarolBesong_Academic_CV_W.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >CV (PDF)</a>
+          </li>
+          <li><a href="mailto:susancarol.besong.tt@gmail.com">Email</a></li>
+          <li><a href="https://github.com/ssncrl" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/susan-carol-besong-77b424241" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Susan-Carol Besong · Software Engineering · Robotics &amp; Automation · Research </span>
-      <span>Built with HTML &amp; CSS.</span>
+      <span>Susan-Carol Besong · University of Central Missouri</span>
+      <a href="#about">Back to top</a>
     </div>
   </footer>
 </body>
