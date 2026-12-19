@@ -654,7 +654,8 @@ p {
   color: #fff;
 }
 
-.nav-links a[aria-current="page"] {
+.nav-links a[aria-current="page"],
+.nav-links a[aria-current="location"] {
   color: var(--blue);
   font-weight: 700;
   text-decoration: underline;
